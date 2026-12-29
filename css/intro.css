@@ -1,0 +1,107 @@
+
+
+/*
+-----------------------------------------------
+TheCookieClubHouse Base Style Sheet
+Author:   Mikal Morello (Micagrafica.com)
+Date:     2 February 2010
+----------------------------------------------- */
+
+
+/* ---------------------- =SITEWIDE STYLES */
+
+body {
+	height:100%;
+	background: #000; /*url('../images/joeledoux_bg_grass.jpg');*/
+    letter-spacing: normal;
+	position: relative;
+	text-align: center;
+	margin: 0 0 0 0;
+	overflow-x: hidden;
+}
+
+
+#sky {
+	height:700px;
+	background: #000 url('../images/bg.jpg');
+	background-repeat:no-repeat;
+	background-position: top; 
+    text-align:left; 
+    width: 100%; 
+    margin:0 auto; 
+	position: relative;
+} 
+
+#sky a:hover{
+	height:700px;
+	background: #000 url('../images/bg2.jpg');
+	background-repeat:no-repeat;
+	background-position: top; 
+    text-align:left; 
+    width: 100%; 
+    margin:0 auto; 
+	position: relative;
+} 
+
+a {
+    display: block;
+}
+#hill {
+	height: 150px;
+	background:url('../images/joeledoux_bg_hill_repeat.png');
+	background-repeat:repeat-x;
+	bottom: 0;
+	position: absolute;
+	width: 100%;
+	left: 25%;
+}
+#hill2 {
+	height: 150px;
+	background:url('../images/joeledoux_bg_hill_repeat.png');
+	background-repeat:repeat-x;
+	bottom: 0;
+	position: absolute;
+	width: 100%;
+}
+
+.email {
+ font-family: Georgia, "Times New Roman", Times, serif;
+ font-size: 16px;
+ font-weight:bold;
+ text-align:center;
+ color: #92259c;
+ margin-right: 5%;
+}
+
+.email a{
+	color:#dbae47;
+}
+
+/*#tree {
+	height: 650px;
+	width: 506px;
+	background:url('../images/joeledoux_bg_tree.png');
+	background-repeat:no-repeat;
+	position: relative;
+	float: right;
+	margin: 90px 30% 0 0;
+	z-index: 2;
+}
+*/
+p {
+	 margin: 0;
+}
+
+/* ---------------------- =ANIMATION STYLES */
+#mikeanimation {
+	background: url('../images/animation.gif');
+	background-repeat:repeat;
+	height:1000px;
+	width:100%;
+	z-index:22222;
+    margin:0 auto; 
+	position: relative;
+	float: left;
+}
+
+/* ---------------------- =PASSWORD STYLES */

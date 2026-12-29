@@ -1,0 +1,825 @@
+
+
+/*
+-----------------------------------------------
+Joe Ledoux Base Style Sheet
+Author:   Mikal Morello (Micagrafica.com)
+Date:     23 March 2011
+----------------------------------------------- */
+
+
+/* ---------------------- =SITEWIDE STYLES */
+/*html, body {
+height: 100%;
+}*/
+
+body {
+	height:100%;
+	background: #110804;
+    letter-spacing: normal;
+	position: relative;
+	text-align: center;
+	margin: 0 0 0 0;
+	overflow-x: hidden;
+}
+
+p {
+	margin: 0;
+	text-align: left;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	line-height: 20px;
+	color: #383434;
+}
+
+h1, h2, h3, h4 {
+	text-align: left;
+	font-family:Georgia, "Times New Roman", Times, serif;
+	color: #383434;
+	font-weight: normal;
+	margin: 0;
+}
+
+h1 {
+	font-size:30px;
+	color: #75484b;
+	font-weight: bold;
+	text-transform:uppercase;
+	text-align:center;
+	background: url(../images/content_h1_bg.jpg);
+	background-repeat:no-repeat;
+	background-position:center;
+	padding: 0 0 20px 0;
+	margin-bottom: 20px;
+}
+
+h2 {
+	font-size:24px;
+	color: #5b292f;
+	padding: 0 0 10px 0;
+}
+
+h3 {
+	color: #5b292f;
+	padding: 20px 0 10px 0;
+}
+
+h4 {
+	font-size:20px;
+	padding: 0 0 10px 0;
+}
+
+
+h5, #footer_wood ul {
+	color: #731b23;
+	font-size:18px;
+	line-height: 24px;
+	font-weight:normal;
+}
+
+h6 {
+	font-size:20px;
+	color: #731b23;
+	padding: 0 0 20px 0;
+	background:url(../images/content_h6_bg.jpg);
+	background-position:center;
+	background-repeat:no-repeat;
+	text-align:center;
+	font-style:italic;
+	font-weight:normal;
+	position:  relative;
+	margin: 15px auto;
+	width: 390px;
+}
+
+h6 a{ 
+   text-decoration:none;
+}
+
+
+.date {
+	font-family: Georgia, "Times New Roman", Times, serif;
+	font-size: 16px;
+	color: #111;
+}
+
+.purple {
+	color: #530b5d;
+}
+
+a.eventlink, a.eventlink:visited  {
+	background: #f8f7fa;
+	border-radius: 12px;
+	padding: 10px;
+	box-shadow: 0 0 2px #000;
+	text-decoration: none;
+	border: 1px solid #999;
+}
+
+a.eventlink:hover {
+	background: #60116a;
+	color:#fff;
+}
+
+#wrapper {
+	height: 100%;
+}
+
+.center {
+	margin-left: 50%;
+	position: relative;
+	float: left;
+	z-index: 3;
+}
+
+.centeralign {
+	margin: 0 auto;
+	position: relative;
+}
+
+.textcenter {
+	text-align: center!important;
+}
+
+.left {
+	float: left;
+	position: relative;
+}
+
+.right {
+	float: right;
+	position: relative;
+}
+
+img.right {
+	padding-left: 15px;
+}
+
+img.marginleft {
+	margin-left: 15px;
+}
+
+img.left {
+	margin-right: 15px;
+}
+
+a img{
+	border: 0;
+}
+
+a {
+	color: #731b23;
+}
+
+a:visited, a:hover {
+	color:#75484b;
+}
+
+.nospace {
+	margin: 0;
+	padding: 0;
+}
+
+.bottom {
+	bottom: 0;
+}
+
+.emph {
+	font-style:italic;
+}
+.bold {
+	font-weight:bold;
+}
+
+hr.show {
+	background: url(../images/hr_divider.png);
+	width: 500px;
+	height: 18px;
+	padding: 30px auto 30px auto;
+	border: 0;
+}
+
+.addthis_toolbox {
+	padding-top: 10px;
+	margin: 0 auto;
+	display: block;
+}
+
+hr.grey {
+	color:#dcdcdc;
+	border:0;
+	background-color:#dcdcdc;
+}
+
+.content ul {
+	text-align: left;
+	font-family:Verdana, Geneva, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+	line-height: 20px;
+	color: #383434;
+	list-style-image: url(../images/ul_star.png);
+}
+/* ---------------------- =HEADER STYLES */
+.header_curtain {
+	
+	background-repeat:repeat-x;
+	z-index: 17;
+	position: relative;
+}
+
+#headermain{
+	background: url(../images/header_curtain_dark.jpg);
+	height: 84px;
+}
+
+#headersubpage{
+	background: url(../images/stage_main_subpage.jpg);
+	height: 138px;
+}
+
+#header_wrapper {
+	width: 910px;
+	background:url(../images/menu_bg_dark.png);
+	background-position:center;
+	background-repeat:no-repeat;
+	height: 84px;
+	padding: 0;
+	position: relative;
+}
+
+#header_wrapper ul{
+	padding-top: 20px;
+	margin: 0;
+	text-align:center;
+	color: #42151a;
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-size:18px;
+}
+
+#header_wrapper li{
+	list-style-type: none;
+	padding: 0 10px 0 30px;
+	margin: 0;
+	display: inline;
+	height: 35px;
+	text-align:center;
+}
+
+.linkselected{
+	background: url(../images/menu_selected_star_glow.png);
+	background-repeat:no-repeat;
+	width: 20px;
+}
+
+#header_wrapper a{
+	color: #d4a135;
+	text-decoration: none;
+	text-transform: capitalize;
+}
+
+#header_wrapper a:hover{
+	color: #bb8a23;
+}
+
+#header_wrapper a:selected{
+	color: #bb8a23;
+}
+/* ---------------------- =STAGE STYLES */
+#stage_curtainshade {
+	background: url(../images/header_curtain_shade.png);
+	background-repeat:repeat-x;
+	height: 16px;
+	width: 100%;
+	z-index: 6;
+	position: relative;
+}
+
+#stage_curtain_top{
+	background: url(../images/stage_curtain_top_dark.png);
+	background-repeat:no-repeat;
+	height: 66px;
+    width: 950px; 
+	margin:  0 0 0 -475px;
+}
+
+#stage_curtain_left{
+	background: url(../images/stage_curtain_left_dark.png);
+	background-repeat: no-repeat;
+	height: 554px;
+    width: 90px; 
+	position: absolute;
+	margin-top:  0;
+	z-index: 4;
+}
+
+#stage_curtain_right{
+	background: url(../images/stage_curtain_right_dark.png);
+	background-repeat: no-repeat;
+	height: 554px;
+    width: 90px; 
+	float: right;
+	position: absolute;
+	margin-top:  0;
+	right:0;
+	z-index: 5;
+}
+
+#floatwrapper {
+	height: 638px;
+	position: relative;
+	float: left;
+	width: 100%;
+	overflow:hidden;
+	display: inline;
+}
+
+#stage_main{
+    background: #0b010c url('../images/stage_main_nologo_dark_glow.jpg');
+	background-repeat: no-repeat;
+	background-position:center;
+	height: 537px;
+    width: 100%; 
+    margin:0 auto; 
+	position: relative;
+	display: block;
+}
+
+#stage_main:hover{ 
+    background: #0b010c url('../images/stage_main_nologo_dark_glow.jpg');
+	background-repeat: no-repeat;
+	background-position:center;
+	height: 537px;
+    width: 100%; 
+    margin:0 auto; 
+	position: relative;
+	display: block;
+}
+
+#stage_woodtop {
+	background: url('../images/stage_wood_top_dark.jpg');
+	background-repeat:repeat-x;
+	height: 34px;
+}
+
+#stage_woodbottom {
+	background: #660000 url('../images/stage_wood_bottom_dark.jpg');
+	background-repeat:repeat-x;
+	height: 84px;
+}
+
+#stage_chairs {
+	background:url('../images/stage_chairs_darker.jpg');
+	background-repeat:repeat-x;
+	background-position:center;
+	height: 80px;
+}
+
+#stage_wrapper {
+	width: 900px;
+	margin: 0 auto;
+	position: relative;
+	height: 537px;
+}
+
+#hill {
+	height: 141px;
+	background: url('../images/joeledoux_grass_2_dark.png');
+	background-position:left;
+	background-repeat:repeat-x;
+	bottom: 0;
+	width: 100%;
+	position: absolute;
+}
+
+#hill2 {
+	height: 141px;
+	background: url('../images/joeledoux_grass_2_dark.png');
+	background-position:center;
+	background-repeat:repeat-x;
+	bottom: 0px;
+	width: 100%;
+	left: 15%;
+	position: absolute;
+	/*z-index: 3;*/
+}
+
+#tree {
+	background: url('../images/stage_tree_3_small.png');
+	margin-top: -150px;
+	margin-right: 90px;
+	height:625px;
+	width:483px;
+	display: block;
+}
+
+/*#tree:hover{
+	background: url('../images/stage_tree_3_small_dark2.png');
+	margin-top: -150px;
+	margin-right: 90px;
+	height:625px;
+	width:483px;
+	display: block;
+
+}*/
+
+#mushroom {
+	background: url('../images/stage_mushroom.png');
+	display:block;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	height: 271px;
+	width: 232px;
+}
+
+/*#mushroom:hover {
+	background: url('../images/stage_mushroom_dark.png');
+	position: absolute;
+	display:block;
+	bottom: 0;
+	left: 0;
+	height: 271px;
+	width: 232px;
+}*/
+
+#logo {
+	background: url('../images/joeledoux_logo_dark2.png');
+	display:block;
+	height: 200px;
+	width: 297px;
+	margin-bottom: -165px;
+}
+
+/*#logo:hover {
+	background: url('../images/joeledoux_logo_dark1.png');
+	display:block;
+	height: 200px;
+	width: 297px;
+	margin-bottom: -165px;
+}*/
+/* ---------------------- =BODY STYLES */
+#contentwrapper {
+	/*position: absolute;*/
+	position: relative;
+	margin-left: 50%;
+	z-index:18;
+	float: left;
+}
+
+.content {
+	width: 701px;
+	margin-top: -50px;
+	margin-left: -350px;
+	margin-bottom: 50px;
+}
+
+#contenttop {
+	background: url(../images/content_top.png);
+	background-repeat:no-repeat;
+	height: 17px;
+}
+
+#contentarea {
+	background: url(../images/content_bg.png);
+	background-repeat:repeat-y;
+	/*height: 900px;*/
+	text-align:left;
+	display:block;
+	padding: 30px 45px;
+	width: 611px;
+}
+
+#contentarea .border{
+	border:9px #ddd5d5 solid;
+}
+
+#contentarea .bordersmall{
+	border:3px #ddd5d5 solid;
+}
+
+.marginfix {
+	margin-left: -41px;
+}
+
+#lastbtn, #photosbtn, #mediabtn, #videobtn {
+	width: 150px;
+	height: 69px;
+	float: left;
+	position: relative;
+	margin-left: -41px;
+}
+
+#lastbtn {
+	background: url(../images/content_last_button.jpg);
+}
+
+#photosbtn {
+	background: url(../images/content_photos_button.jpg);
+}
+
+#mediabtn {
+	background: url(../images/content_media_button.jpg);
+}
+
+#videobtn {
+	background: url(../images/content_video_button.jpg);
+}
+
+#nextbtn, #videonbtn, #medianbtn, #pressnbtn  {
+	width: 150px;
+	height: 69px;
+	float: right;
+	position: relative;
+	margin-right: -40px;
+}
+
+#nextbtn {
+	background: url(../images/content_next_button.jpg);
+}
+
+#videonbtn {
+	background: url(../images/content_videon_button.jpg);
+}
+
+#medianbtn {
+	background: url(../images/content_median_button.jpg);
+}
+
+#pressnbtn {
+	background: url(../images/content_pressn_button.jpg);
+}
+
+.caption p{
+	padding: 0 0 0 0;
+	color:#75484b;
+	font-family:Georgia, "Times New Roman", Times, serif;
+	font-style:italic;
+	font-size:14px;
+	text-align: center;
+	width:inherit;
+}
+
+blockquote {
+	background:  url(../images/quote.png);
+	background-repeat:no-repeat;
+	background-position:top left;
+	font-style: italic;
+	padding: 20px 0 0 30px;
+	margin: 0;
+}
+
+blockquote p{
+	font-size:13px;
+}
+
+#contentbottom {
+	background: url(../images/content_bottom.png);
+	background-repeat:no-repeat;
+	height: 16px;
+}
+
+.highlight {
+	background: #5b292f; 
+	width:100%;
+	color: #fff;
+}
+
+
+/* ---------------------- =FOOTER STYLES */
+#footer_darkbrwn {
+	background: #200f05;
+}
+#footer_lightbrwn {
+	background: #2b1609;
+	height: 135px;
+	margin-top: -135px;
+}
+
+#footer_wood {
+	background: #200f05 url(../images/bg_wood_bottom.jpg);
+	background-repeat:repeat-x;
+	height: 194px;
+	/*z-index: 20;*/
+	/*bottom: 0;*/
+	margin: 0 auto;
+	position: relative;
+	width: 100%;
+	padding-top: 30px;
+}
+
+#footer_wood ul{
+	margin: 0;
+	padding: 15px 20px;
+	float: left;
+	width: 300px;
+	font-family:Georgia, "Times New Roman", Times, serif;
+}
+
+#footer_wood li {
+	/*float: left;*/
+	list-style-type: none;
+	padding: 5px 5px;
+	display: inline;
+	height: 35px;
+	text-align:center;
+}
+
+
+/*#ticket {
+	margin-top: -60px;;
+}*/
+
+#ticket {
+	background: url('../images/footer_ticket.png');
+	height:165px;
+	width:282px;
+	display: block;
+	float: left;
+	margin-top: -60px;
+}
+
+#ticket:hover{
+	background: url('../images/footer_ticket.png');
+	height:165px;
+	width:282px;
+	display: block;
+	float: left;
+	margin-top: -40px;
+	
+}
+
+#footer_wrapper {
+	width: 910px;
+	background:#0C3;
+}
+
+#footer_right {
+	width: 282px;
+}
+
+#footer_right img{
+	padding-right: 5px;
+}
+
+/* ---------------------- =CONTACT FORM STYLES */
+
+#contact-area {
+	width: 540px;
+	margin-top: 25px;;
+}
+
+#contact-area input, #contact-area textarea {
+	padding: 5px;
+	width: 420px;
+	font-family: Helvetica, sans-serif;
+	font-size: 12px;
+	margin-left: 15px;
+	border: 2px solid #ccc;
+}
+
+#contact-area textarea {
+	height: 90px;
+}
+
+#contact-area textarea:focus, #contact-area input:focus {
+	border: 2px solid #900;
+}
+
+#contact-area input.submit-button{
+	width: 100px;
+	float: right;
+	font-weight: bold;
+	background:#f0f0f0;
+}
+
+#contact-area input.submit-button:hover { 
+	width: 100px;
+	float: right;
+	background:#fff;
+	color: #900;
+	border: 2px solid #900;
+}
+
+
+td.left {
+	width: 80px;
+	text-align: left;
+	font-size: 1.4em;
+}
+
+#captchaarea {
+	float: right;
+	position: relative;
+}
+
+/* ---------------------- =SECRET STYLES */
+
+#secret {
+	background: #000 url('../images/secret_bg.jpg');
+	background-repeat:no-repeat;
+	background-attachment:fixed;
+	background-position:top;
+	min-height: 100%;
+	height: 100%;
+} 
+
+#secretcontent {
+	/* Fallback for web browsers that doesn't support RGBa */
+	background: rgb(0, 0, 0);
+	/* RGBa with 0.6 opacity */
+	background: rgba(0, 0, 0, 0.6);
+	/* For IE 5.5 - 7*/
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000);
+	/* For IE 8*/
+	-ms-filter: "progid:DXImageTransform.Microsoft.gradient(startColorstr=#99000000, endColorstr=#99000000)";
+	width: 701px;
+	height: 100%;
+	margin:0 auto;
+	position: relative;
+	z-index:2;
+}
+
+#secretcontent p,#secretcontent h3{ 
+	color: #fff;
+}
+
+#secretcontent h3{
+	font-size:26px;
+}
+
+.secretvideo {
+	padding: 100px 0;
+}
+
+#secrethill {
+	height: 141px;
+	background: url('../images/joeledoux_grass_2_dark.png');
+	background-position:center;
+	background-repeat:repeat-x;
+	top: 560px;
+	width: 100%;
+	left: 20%;
+	position: absolute;
+	/*z-index: 3;*/
+}
+/* ---------------------- =SECRET FORM */
+
+#passwordform {
+	padding-top: 30%;
+	padding-bottom: 40%;
+	
+}
+
+.textinput {
+background: #FFFFFF;
+border:1px solid #1A2022;
+margin:4px;
+padding:10px;
+vertical-align:middle;
+width:200px;
+border-radius: 3px;
+-webkit-border-radius: 3px;
+-moz-border-radius: 3px;
+}
+
+.textinput:hover {
+	background: #CCC;
+}
+
+.myButton {
+	-moz-box-shadow:inset 0px 1px 0px 0px #ffffff;
+	-webkit-box-shadow:inset 0px 1px 0px 0px #ffffff;
+	box-shadow:inset 0px 1px 0px 0px #ffffff;
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #ededed), color-stop(1, #dfdfdf) );
+	background:-moz-linear-gradient( center top, #ededed 5%, #dfdfdf 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#ededed', endColorstr='#dfdfdf');
+	background-color:#ededed;
+	-moz-border-radius:6px;
+	-webkit-border-radius:6px;
+	border-radius:6px;
+	border:1px solid #e3e3e3;
+	display:inline-block;
+	color:#777777;
+	font-family:arial;
+	font-size:22px;
+	font-weight:bold;
+	padding:6px 24px;
+	text-decoration:none;
+	text-shadow:1px 1px 0px #ffffff;
+}.myButton:hover {
+	background:-webkit-gradient( linear, left top, left bottom, color-stop(0.05, #dfdfdf), color-stop(1, #ededed) );
+	background:-moz-linear-gradient( center top, #dfdfdf 5%, #ededed 100% );
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr='#dfdfdf', endColorstr='#ededed');
+	color:#eecb4d;
+	background-color:#dfdfdf;
+}.myButton:active {
+	position:relative;
+	top:1px;
+}
+
+#incantationerror {
+	color:#eecb4d;
+	font-style:italic;
+	font-size:18px;
+}
